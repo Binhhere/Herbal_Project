@@ -1,6 +1,6 @@
 # 🌿 Herbal Website — Traditional Medicine (Herbal) Website
 
-> Course project for CSE310 — Trần Khánh Bình & Trần Thị Như Quỳnh
+> Course project for CSE310 — Trần Khánh Bình 
 
 A web project for presenting and selling herbal products and traditional medicine (Eastern medicine). The site supports three user roles: Customer, Doctor, and Manager (Administrator).
 
